@@ -1,0 +1,24 @@
+{
+  "name": "vibeconnect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VibeConnect — Security-first random adult video discovery & time-based premium matching MVP",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:api & npm run dev:web",
+    "dev:api": "npm --workspace=@vibeconnect/api run dev",
+    "dev:web": "npm --workspace=@vibeconnect/web run dev",
+    "build": "npm --workspace=@vibeconnect/shared run build && npm --workspace=@vibeconnect/api run build && npm --workspace=@vibeconnect/web run build",
+    "typecheck": "npm --workspace=@vibeconnect/shared run typecheck && npm --workspace=@vibeconnect/api run typecheck && npm --workspace=@vibeconnect/web run typecheck",
+    "test": "npm --workspace=@vibeconnect/api test && npm --workspace=@vibeconnect/web test",
+    "test:api": "npm --workspace=@vibeconnect/api test",
+    "test:web": "npm --workspace=@vibeconnect/web test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+
